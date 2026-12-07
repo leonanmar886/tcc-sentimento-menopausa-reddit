@@ -1,0 +1,15 @@
+{
+  "model": "claude-haiku-5-5",
+  "max_tokens": 300,
+  "prompt": "../prompt_v1.md",
+  "batch_api_for": [
+    "03_corpus.jsonl"
+  ],
+  "thinking": {
+    "type": "disabled"
+  },
+  "output_config": {
+    "effort": "medium"
+  },
+  "obs": "Modelos 5.5 não aceitam temperature/top_p/top_k; raciocínio prévio desativado para que os 300 tokens fiquem só para a resposta JSON."
+}

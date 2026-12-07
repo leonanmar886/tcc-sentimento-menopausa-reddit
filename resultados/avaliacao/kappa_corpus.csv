@@ -1,0 +1,5 @@
+,VADER,RoBERTa,LLM_pasta_haiku,LLM_pasta_sonnet
+VADER,1.0,0.16,0.128,0.148
+RoBERTa,0.16,1.0,0.381,0.389
+LLM_pasta_haiku,0.128,0.381,1.0,0.67
+LLM_pasta_sonnet,0.148,0.389,0.67,1.0
