@@ -1,0 +1,15 @@
+{
+  "title": "Análise de sentimento em relatos sobre menopausa no Reddit: código, instrução do LLM, rótulos e resultados",
+  "upload_type": "dataset",
+  "description": "Material complementar do Trabalho de Conclusão de Curso \"Análise de sentimento em relatos sobre menopausa no Reddit\" (Bacharelado em Ciência da Computação, Universidade Federal do Ceará, 2026). Contém o código da pesquisa, a instrução usada nos modelos Claude Haiku 5.5 e Claude Sonnet 5.5, o registro dos lotes enviados à API, os rótulos de sentimento atribuídos pelo VADER, pelo RoBERTa e pelos dois LLMs às 12.792 publicações do r/Menopause (identificadas apenas por código interno, sem texto), o padrão-ouro de 300 publicações anotadas por pessoas e as tabelas e figuras agregadas.",
+  "creators": [
+    {"name": "Carneiro, Francisco Leonan Marques Santos", "affiliation": "Universidade Federal do Ceará"}
+  ],
+  "contributors": [
+    {"name": "Andrade, Rossana Maria de Castro", "affiliation": "Universidade Federal do Ceará", "type": "Supervisor"},
+    {"name": "Costa Junior, Evilásio", "affiliation": "Universidade Federal do Ceará", "type": "Supervisor"}
+  ],
+  "keywords": ["análise de sentimento", "menopausa", "modelos de linguagem de grande porte", "Reddit", "processamento de linguagem natural"],
+  "license": "cc-by-4.0",
+  "language": "por"
+}
